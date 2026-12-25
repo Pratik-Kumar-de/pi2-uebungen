@@ -1,0 +1,33 @@
+# Build output
+out/
+bin/
+target/
+*.class
+
+# Test and mutation reports
+report/
+
+# IDE
+.idea/
+
+# Secrets
+.env
+*.env
+
+# Tutor corrections (not for publishing)
+korrekturen/
+
+# TeX temp files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS files
+.DS_Store
+Thumbs.db
